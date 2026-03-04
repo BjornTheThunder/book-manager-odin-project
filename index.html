@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>The Great Library - Scroll Management</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <h1>Bibliotheca</h1>
+        </header>
+
+        <section class="controls">
+            <input type="text" placeholder="Search the scrolls..." />
+            <button class="btn" id="add-scroll-btn">+ Add New Scroll</button>
+
+            <div id="scroll-modal" class="modal">
+                <div class="modal-content">
+                    <span class="close-modal">&times;</span>
+                    <h2>New Manuscript</h2>
+                    <form id="scroll-form">
+                        <div class="form-group">
+                            <label>Title</label>
+                            <input
+                                type="text"
+                                id="title"
+                                required
+                                placeholder="e.g. The Odyssey"
+                            />
+                        </div>
+                        <div class="form-group">
+                            <label>Author</label>
+                            <input
+                                type="text"
+                                id="author"
+                                required
+                                placeholder="e.g. Homer"
+                            />
+                        </div>
+                        <div class="form-group">
+                            <label>Brief Description</label>
+                            <textarea
+                                id="description"
+                                rows="4"
+                                required
+                            ></textarea>
+                        </div>
+                        <button type="submit" class="btn">
+                            Seal & Archive
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <main class="collection-grid" id="collection-grid"></main>
+
+        <script src="main.js"></script>
+    </body>
+</html>
